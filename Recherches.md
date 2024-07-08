@@ -1,1 +1,1 @@
-Documentation des recherches
+### Recherche sur l'architecture logiciel à adopter
