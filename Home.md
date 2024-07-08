@@ -1,4 +1,4 @@
-## Features
+## Features `v1.0.0`
 
 Integrated Development Environment (1ère phase) :
 
