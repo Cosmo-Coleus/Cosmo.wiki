@@ -1,1 +1,2 @@
-Welcome to the Cosmo wiki!
+## Tech Stack
+- Ratatui
