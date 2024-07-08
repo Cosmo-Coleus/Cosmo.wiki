@@ -6,5 +6,11 @@ Integrated Development Environment (1ère phase) :
 - Éditeur de texte : créer ou modifier un fichier texte.
 - LSP-server avec rust-analyzer.
 
+## Objectifs
+- IDE en VIM mode
+- Épuré et agréable visuellement
+- Facilement configurable
+- Portable
+
 ## Tech Stack
 - Ratatui
