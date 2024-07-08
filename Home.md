@@ -8,5 +8,3 @@ Integrated Development Environment (1ère phase) :
 
 ## Tech Stack
 - Ratatui
-
-## Architecture Logiciel
